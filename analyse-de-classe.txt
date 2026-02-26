@@ -1,0 +1,50 @@
+class Personnage
+{
+    public function __construct(private string $nom, private int $vie)
+    {
+
+    }
+
+    public function getNom() : string
+    {
+        return $this->nom;
+    }
+
+    public function setNom(string $nom) : void
+    {
+        $this->nom = $nom;
+    }
+
+    public function getVie() : int
+    {
+        return $this->vie;
+    }
+
+    public function setVie(int $vie) : void
+    {
+        $this->vie = $vie;
+    }
+}
+
+
+Nom de la classe : Personnage
+
+Construction (constructeur)
+Le constructeur attend 2 paramètres obligatoires :
+
+$nom — une chaîne de caractères (string)
+$vie — un entier (int)
+
+Attributs
+Les deux attributs sont déclarés directement dans le constructeur via la promotion de propriétés (syntaxe PHP 8+), ils sont tous les deux en visibilité private :
+
+$nom → string
+$vie → int
+
+Méthodes
+La classe expose 4 méthodes publiques, toutes des getters/setters classiques :
+__construct	Initialise l'objet avec un nom et des points de vie.	void (implicite)
+getNom() Retourne le nom du personnage string
+setNom(string $nom) Modifie le nom du personnage void 
+getVie() Retourne les points de vie int
+setVie(int $vie) Modifie les points de vie void
